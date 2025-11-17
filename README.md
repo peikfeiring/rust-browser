@@ -1,0 +1,1 @@
+Learning rust and browser engineering with the https://browser.engineering/ book
